@@ -1,0 +1,7 @@
+#define _CRT_SECURE_NO_WARNINGS
+#include<stdio.h>
+
+int main() {
+	printf("%d ~", printf("%d", printf("%d ", 2026)));
+	return 0;
+}
